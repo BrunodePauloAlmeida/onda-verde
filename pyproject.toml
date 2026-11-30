@@ -1,0 +1,24 @@
+[project]
+name = "onda-verde"
+version = "0.1.0"
+description = "Traffic signal timing optimisation for a whole Rio corridor such as Avenida Brasil: a microscopic traffic simulator on the real street geometry, then cycle lengths, splits and offsets for green waves in both directions."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115",
+    "numpy>=1.26",
+    "uvicorn>=0.30",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["onda_verde*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
